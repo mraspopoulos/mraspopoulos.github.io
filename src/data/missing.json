@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "summary": {
-    "publications_on_site": 57,
-    "looked_up_by_doi": 51,
+    "publications_on_site": 58,
+    "looked_up_by_doi": 52,
     "looked_up_by_s2_id": 6,
     "no_identifier": 0,
     "lookup_ok": 56,
-    "not_indexed": 1,
+    "not_indexed": 2,
     "lookup_failed": 0,
     "suspicious_decreases": 0
   },
@@ -18,6 +18,15 @@
       "year": 2026,
       "via": "doi",
       "identifier": "doi: 10.1109/jispin.2026.3749195",
+      "reason": "not indexed by Semantic Scholar",
+      "action": "Verify the DOI on doi.org. If correct but Semantic Scholar has not indexed it, email feedback@semanticscholar.org."
+    },
+    {
+      "file": "2026-Covariance-Guided-Adaptive-Beam-Probing.md",
+      "title": "Covariance-Guided Adaptive Beam Probing with a Physics-Informed MLP for Beam Angle Optimization in Massive MIMO",
+      "year": 2027,
+      "via": "doi",
+      "identifier": "https://doi.org/10.3390/network0004748165",
       "reason": "not indexed by Semantic Scholar",
       "action": "Verify the DOI on doi.org. If correct but Semantic Scholar has not indexed it, email feedback@semanticscholar.org."
     }
